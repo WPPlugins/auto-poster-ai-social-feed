@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "auto-poster-ai-social-feed/feed",
+	"title": "Auto Poster AI Social Feed",
+	"category": "embed",
+	"icon": "format-gallery",
+	"description": "Show your latest social posts in a feed that updates itself.",
+	"keywords": [ "social", "feed", "gallery", "posts" ],
+	"textdomain": "auto-poster-ai-social-feed",
+	"attributes": {
+		"widgetId": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js"
+}

@@ -1,0 +1,106 @@
+# Copyright (C) 2026 Auto Poster AI
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-04T06:33:33+00:00\n"
+"Project-Id-Version: Auto Poster AI – Social Feed 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/auto-poster-ai-social-feed\n"
+"X-Domain: auto-poster-ai-social-feed\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: auto-poster-ai-social-feed.php:3
+#: auto-poster-ai-social-feed.php:116
+#: auto-poster-ai-social-feed.php:136
+msgid "Auto Poster AI – Social Feed"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: auto-poster-ai-social-feed.php:4
+msgid "https://autoposter.ai/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: auto-poster-ai-social-feed.php:5
+msgid "Show your latest social posts on your site in a feed that updates itself. Add the block or shortcode and paste your Auto Poster AI widget ID."
+msgstr ""
+
+#. Author of the plugin
+#: auto-poster-ai-social-feed.php:9
+msgid "Auto Poster AI"
+msgstr ""
+
+#. Author URI of the plugin
+#: auto-poster-ai-social-feed.php:10
+msgid "https://autoposter.ai"
+msgstr ""
+
+#: auto-poster-ai-social-feed.php:117
+msgid "Social Feed"
+msgstr ""
+
+#: auto-poster-ai-social-feed.php:126
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: link to the Widgets page in Auto Poster AI
+#: auto-poster-ai-social-feed.php:142
+#, php-format
+msgid "Design your feed in <a href=\"%s\" target=\"_blank\" rel=\"noopener\">Auto Poster AI → Widgets</a> and copy its widget ID. Then add the Auto Poster AI Social Feed block to any page, or use the shortcode below."
+msgstr ""
+
+#: auto-poster-ai-social-feed.php:160
+msgid "Floating widget ID"
+msgstr ""
+
+#: auto-poster-ai-social-feed.php:163
+msgid "Optional. Shows a floating widget on every page of your site. Leave empty to show widgets only where you add the block or shortcode."
+msgstr ""
+
+#: block/index.js:14
+msgid "Auto Poster AI Social Feed"
+msgstr ""
+
+#: block/index.js:15
+msgid "Paste the widget ID from Widgets in Auto Poster AI. The feed shows on the published page."
+msgstr ""
+
+#: block/index.js:18
+msgid "Widget ID"
+msgstr ""
+
+#: block/block.json
+msgctxt "block title"
+msgid "Auto Poster AI Social Feed"
+msgstr ""
+
+#: block/block.json
+msgctxt "block description"
+msgid "Show your latest social posts in a feed that updates itself."
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "social"
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "feed"
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "gallery"
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr ""
